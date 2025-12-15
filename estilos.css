@@ -1,0 +1,127 @@
+/* ESTILOS PERSONALIZADOS PARA TECHGADGET */
+
+/* Ajuste para barra de navegación fija */
+body {
+    padding-top: 76px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilos del carrusel */
+.carrusel-item {
+    height: 500px;
+}
+
+.carrusel-item img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.carrusel-caption {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Tarjetas con efecto hover */
+.tarjeta {
+    transition: transform 0.3s ease;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Botones personalizados */
+.boton-primario {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.boton-primario:hover {
+    background-color: #0b5ed7;
+    transform: scale(1.05);
+}
+
+/* Colores personalizados */
+.fondo-tecnologia {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.texto-destacado {
+    color: #0d6efd;
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    .carrusel-item {
+        height: 300px;
+    }
+    
+    body {
+        padding-top: 66px;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .display-5 {
+        font-size: 1.75rem;
+    }
+}
+
+/* Acordeón personalizado */
+.acordeon-boton:not(.collapsed) {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+}
+
+/* Pestañas personalizadas */
+.nav-pestañas .nav-enlace.active {
+    color: #0d6efd;
+    border-bottom: 3px solid #0d6efd;
+}
+
+/* Formularios */
+.formulario-personalizado .form-control {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px 15px;
+}
+
+.formulario-personalizado .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Utilidades adicionales */
+.sombra-suave {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.borde-redondeado {
+    border-radius: 10px;
+}
+
+/* Espaciados personalizados */
+.espaciado-seccion {
+    padding: 60px 0;
+}
+
+.margen-superior {
+    margin-top: 30px;
+}
+
+/* Iconos grandes */
+.icono-grande {
+    font-size: 3rem;
+}

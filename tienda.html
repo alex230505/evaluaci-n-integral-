@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - TechGadget</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-cpu-fill me-2"></i>TechGadget</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navegacionPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navegacionPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html"><i class="bi bi-people me-1"></i>Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tienda.html"><i class="bi bi-shop me-1"></i>Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="bi bi-envelope me-1"></i>Contacto</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="bi bi-three-dots-vertical me-1"></i>Más</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="blog.html"><i class="bi bi-journal-text me-2"></i>Blog</a></li>
+                            <li><a class="dropdown-item" href="noticias.html"><i class="bi bi-newspaper me-2"></i>Noticias</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="container my-5 pt-5">
+        <h1 class="text-center mb-4">Nuestros Productos</h1>
+        <p class="text-center text-muted mb-5">Descubre nuestra selección de gadgets tecnológicos</p>
+
+        <!-- Tabs de Categorías -->
+        <ul class="nav nav-tabs justify-content-center mb-5" id="categoriasTab">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ropa">Ropa Tecnológica</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#laptops">Laptops</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#accesorios">Accesorios</button>
+            </li>
+        </ul>
+
+        <!-- Contenido de Tabs -->
+        <div class="tab-content" id="contenidoTab">
+            <!-- Tab Ropa -->
+            <div class="tab-pane fade show active" id="ropa">
+                <div class="row">
+                    <!-- Producto 1 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/polodehombre.jpg" 
+                                 class="card-img-top" alt="Camiseta de hombre">
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta de hombre</h5>
+                                <p class="card-text">Algodón 100% con un diseño minimalista. Tela respirable y cómoda para uso diario.</p>
+                                <p class="text-muted small">Disponible en tallas S, M, L, XL</p>
+                                <button class="btn btn-primary" data-bs-toggle="tooltip" data-bs-title="Precio: $24.99">
+                                    <i class="bi bi-cart-plus me-1"></i>Agregar al carrito
+                                </button>
+                                <button class="btn btn-outline-secondary ms-2" data-bs-toggle="modal" data-bs-target="#modalProducto1">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Producto 2 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/camisetademujer.jpg" 
+                                 class="card-img-top" alt="Camiseta de mujer">
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta de mujer</h5>
+                                <p class="card-text">Algodón 100% con corte femenino y diseño exclusivo. Perfecta para el día a día.</p>
+                                <p class="text-muted small">Disponible en tallas XS, S, M, L</p>
+                                <button class="btn btn-primary" data-bs-toggle="tooltip" data-bs-title="Precio: $22.99">
+                                    <i class="bi bi-cart-plus me-1"></i>Agregar al carrito
+                                </button>
+                                <button class="btn btn-outline-secondary ms-2" data-bs-toggle="modal" data-bs-target="#modalProducto2">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Producto 3 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/camisetadeniño.jpg" 
+                                 class="card-img-top" alt="Camiseta de niño">
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta de niño</h5>
+                                <p class="card-text">Algodón 100% hipoalergénico. Diseños divertidos y colores vibrantes para los más pequeños.</p>
+                                <p class="text-muted small">Disponible en tallas 4, 6, 8, 10 años</p>
+                                <button class="btn btn-primary" data-bs-toggle="tooltip" data-bs-title="Precio: $18.99">
+                                    <i class="bi bi-cart-plus me-1"></i>Agregar al carrito
+                                </button>
+                                <button class="btn btn-outline-secondary ms-2" data-bs-toggle="modal" data-bs-target="#modalProducto3">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Laptops -->
+            <div class="tab-pane fade" id="laptops">
+                <div class="row">
+                    <!-- Laptop 1 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/labtop.jpg" 
+                                 class="card-img-top" alt="Laptop HP">
+                            <div class="card-body">
+                                <h5 class="card-title">Laptop HP</h5>
+                                <p class="card-text">Máximo rendimiento para desarrolladores. Procesador Intel Core i7 de 11va generación.</p>
+                                <p class="text-muted small">16GB RAM, 512GB SSD, Pantalla 15.6" FHD</p>
+                                <button class="btn btn-primary" data-bs-toggle="tooltip" data-bs-title="Precio: $899.99">
+                                    <i class="bi bi-cart-plus me-1"></i>Agregar al carrito
+                                </button>
+                                <a href="#especificaciones1" class="btn btn-outline-info ms-2" data-bs-toggle="collapse">
+                                    Ver Especificaciones
+                                </a>
+                                <div class="collapse mt-3" id="especificaciones1">
+                                    <div class="card card-body">
+                                        <ul class="mb-0">
+                                            <li>Procesador: Intel Core i7-1165G7</li>
+                                            <li>Memoria: 16GB DDR4</li>
+                                            <li>Almacenamiento: 512GB SSD NVMe</li>
+                                            <li>Gráficos: Intel Iris Xe</li>
+                                            <li>Sistema operativo: Windows 11 Pro</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Laptop 2 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/labacer.jpg" 
+                                 class="card-img-top" alt="Laptop ACER">
+                            <div class="card-body">
+                                <h5 class="card-title">Laptop ACER</h5>
+                                <p class="card-text">Equilibrio perfecto entre rendimiento y portabilidad. Ideal para estudiantes y profesionales.</p>
+                                <p class="text-muted small">8GB RAM, 256GB SSD, Pantalla 14" Full HD</p>
+                                <button class="btn btn-primary" data-bs-toggle="tooltip" data-bs-title="Precio: $649.99">
+                                    <i class="bi bi-cart-plus me-1"></i>Agregar al carrito
+                                </button>
+                                <a href="#especificaciones2" class="btn btn-outline-info ms-2" data-bs-toggle="collapse">
+                                    Ver Especificaciones
+                                </a>
+                                <div class="collapse mt-3" id="especificaciones2">
+                                    <div class="card card-body">
+                                        <ul class="mb-0">
+                                            <li>Procesador: Intel Core i5-1135G7</li>
+                                            <li>Memoria: 8GB DDR4</li>
+                                            <li>Almacenamiento: 256GB SSD</li>
+                                            <li>Gráficos: Intel UHD</li>
+                                            <li>Autonomía: Hasta 10 horas</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Laptop 3 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/macbook.jpg" 
+                                 class="card-img-top" alt="Laptop APPLE">
+                            <div class="card-body">
+                                <h5 class="card-title">MacBook Air M2</h5>
+                                <p class="card-text">Potencia y elegancia en un diseño ultradelgado. Chip M2 para máximo rendimiento.</p>
+                                <p class="text-muted small">8GB RAM, 256GB SSD, Pantalla 13.6" Liquid Retina</p>
+                                <button class="btn btn-primary" data-bs-toggle="tooltip" data-bs-title="Precio: $1,199.99">
+                                    <i class="bi bi-cart-plus me-1"></i>Agregar al carrito
+                                </button>
+                                <a href="#especificaciones3" class="btn btn-outline-info ms-2" data-bs-toggle="collapse">
+                                    Ver Especificaciones
+                                </a>
+                                <div class="collapse mt-3" id="especificaciones3">
+                                    <div class="card card-body">
+                                        <ul class="mb-0">
+                                            <li>Chip: Apple M2</li>
+                                            <li>Memoria unificada: 8GB</li>
+                                            <li>SSD: 256GB</li>
+                                            <li>Gráficos: 8-core GPU</li>
+                                            <li>Autonomía: Hasta 18 horas</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Accesorios -->
+            <div class="tab-pane fade" id="accesorios">
+                <div class="row">
+                    <!-- Accesorio 1 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/smartw.jpg" 
+                                 class="card-img-top" alt="Smartwatch">
+                            <div class="card-body">
+                                <h5 class="card-title">Smartwatch Series 5</h5>
+                                <p class="card-text">Monitorización de salud, notificaciones y más de 20 modos deportivos.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 text-primary">$199.99</span>
+                                    <span class="badge bg-success">En oferta</span>
+                                </div>
+                                <button class="btn btn-primary w-100 mt-3">
+                                    <i class="bi bi-cart-plus me-1"></i>Comprar ahora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accesorio 2 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/audifonoblu.jpg" 
+                                 class="card-img-top" alt="Audífonos">
+                            <div class="card-body">
+                                <h5 class="card-title">Audífonos Bluetooth</h5>
+                                <p class="card-text">Cancelación de ruido activa y 30 horas de batería. Sonido premium.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 text-primary">$149.99</span>
+                                    <span class="badge bg-warning text-dark">Popular</span>
+                                </div>
+                                <button class="btn btn-primary w-100 mt-3">
+                                    <i class="bi bi-cart-plus me-1"></i>Comprar ahora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accesorio 3 -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <img src="imagenes/camara.jpg" 
+                                 class="card-img-top" alt="Cámara">
+                            <div class="card-body">
+                                <h5 class="card-title">Cámara 360°</h5>
+                                <p class="card-text">Grabación 4K, estabilización inteligente y control por voz.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 text-primary">$299.99</span>
+                                    <span class="badge bg-info">Nuevo</span>
+                                </div>
+                                <button class="btn btn-primary w-100 mt-3">
+                                    <i class="bi bi-cart-plus me-1"></i>Comprar ahora
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal para Producto 1 -->
+        <div class="modal fade" id="modalProducto1" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Camiseta de Hombre - Detalles</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-cpu-fill"></i> TechGadget</h5>
+                    <p class="small">© 2025 TechGadget</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h6>Curso de Diseño y Desarrollo Web</h6>
+                    <p class="small">Evaluación Integral ISIL © 2025-II</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-tiktok fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-youtube fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-5"></i></a>
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Inicializar Tooltips -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+            var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl)
+            })
+        })
+    </script>
+</body>
+</html>
